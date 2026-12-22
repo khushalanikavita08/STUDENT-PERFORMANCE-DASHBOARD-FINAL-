@@ -34,6 +34,7 @@
 - Study behavior types and view student-wise details.
 
 **Tools:** Power BI Desktop · Power Query · DAX · Excel
+ 
 
 ---
 <a id="2"></a>
@@ -211,6 +212,9 @@ RETURN
 ---
 <a id="6"></a>
 ## <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00205A,100:2382E6&height=120&section=header&text=6.%20Dashboard%20Pages&fontSize=30&fontColor=ffffff&fontAlignY=35&animation=fadeIn" width="100%" alt="6. Dashboard Pages"/>
+<img width="1800" height="2060" alt="Dashboard_Full_Page" src="https://github.com/user-attachments/assets/9ea83c4f-fc7a-42e6-8b55-8e7360f7a11e" />
+
+
 
 ### <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00205A,100:2382E6&height=120&section=header&text=Home&fontSize=26&fontColor=ffffff&fontAlignY=35&animation=fadeIn" width="100%" alt="🏠 Home"/>
 > Where do I want to go?
@@ -220,7 +224,10 @@ RETURN
 - Attractive Home Page with heading, sidebar icons and four page cards
 - Buttons for page navigation
 
+
 <p align="center"><img src="images/home.png" alt="🏠 Home" width="90%"/></p>
+<img width="877" height="473" alt="HOME PAGE " src="https://github.com/user-attachments/assets/752eee53-8ced-4484-80e4-2be7c6699f09" />
+
 
 ### <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00205A,100:2382E6&height=120&section=header&text=Academic%20View&fontSize=26&fontColor=ffffff&fontAlignY=35&animation=fadeIn" width="100%" alt="📘 Academic View"/>
 > How are students performing?
@@ -232,6 +239,9 @@ RETURN
 - Slicers: Class, Section, Subject, Term
 
 <p align="center"><img src="images/academic.png" alt="📘 Academic View" width="90%"/></p>
+<img width="925" height="494" alt="ACADEMIC VIEW " src="https://github.com/user-attachments/assets/ac44d79d-1d9e-4d69-8474-4711878f4f52" />
+
+
 
 ### <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00205A,100:2382E6&height=120&section=header&text=Student%20Profile&fontSize=26&fontColor=ffffff&fontAlignY=35&animation=fadeIn" width="100%" alt="👤 Student Profile"/>
 > How is one student doing?
@@ -242,17 +252,23 @@ RETURN
 - Shows ID, Name, Class, Section, Gender and exam-wise scores
 
 <p align="center"><img src="images/profile.png" alt="👤 Student Profile" width="90%"/></p>
+<img width="885" height="487" alt="STUDENT PROFILE" src="https://github.com/user-attachments/assets/4bd90e36-a792-4346-85fb-ea388bbae65b" />
+
 
 ### <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00205A,100:2382E6&height=120&section=header&text=Student%20Tooltip&fontSize=26&fontColor=ffffff&fontAlignY=35&animation=fadeIn" width="100%" alt="💬 Student Tooltip"/>
+ 
 > Can I get a quick summary?
 
 **Visuals:** Tooltip page with Total Students, Average Score and Attendance %
 
 - 600 × 450 tooltip page shown as a quick summary
+-  <img width="398" height="300" alt="TOOLTIPS " src="https://github.com/user-attachments/assets/438604dd-5536-4074-bbdb-9b00861a8afb" />
 
-<p align="center"><img src="images/tooltip.png" alt="💬 Student Tooltip" width="90%"/></p>
 
 ### <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00205A,100:2382E6&height=120&section=header&text=Behavioral%20View&fontSize=26&fontColor=ffffff&fontAlignY=35&animation=fadeIn" width="100%" alt="🧠 Behavioral View"/>
+<img width="854" height="490" alt="BHEAVIRAL VIEW " src="https://github.com/user-attachments/assets/ceb0dede-5d42-4ca8-ac28-cfee35116875" />
+
+ 
 > How is student behavior?
 
 **Visuals:** 3 KPI cards, Behavior Types donut chart and Performance Trend by Term
@@ -261,6 +277,7 @@ RETURN
 - Subject and Term slicers filter only score data
 
 <p align="center"><img src="images/behavior.png" alt="🧠 Behavioral View" width="90%"/></p>
+ 
 
 ### 🎯 Key KPIs
 | KPI | Value | Meaning |
